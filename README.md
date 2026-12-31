@@ -1,6 +1,6 @@
 # Hi, I'm Shuban Patil
 
-Mechanical Engineering student at San José State University interested in FSAE, mechanical design, CAD, robotics, and sensor integration.
+Mechanical Engineering student at SJSU interested in FSAE, mechanical design, CAD, robotics, and sensor integration.
 
 ## Projects
 
