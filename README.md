@@ -1,5 +1,13 @@
-## Hi there 👋
-
+## Hey! I am a Mechanical Engineering major at SJSU interested in FSAE, mechanical design, CAD and sensor integration!
+## I'm currently working on /Have worked on:
+## - FSAE as a steering designer
+## - Gearbox design
+## - Autonomous Robot Project
+# - Strain measurement device
+## I'm currently learning:
+## - Mechanical design and validation
+## - Vehicle Dynamics
+## - Sensor Integration
 <!--
 **shubanpatil/shubanpatil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
