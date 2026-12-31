@@ -6,9 +6,9 @@ Mechanical Engineering student at SJSU interested in FSAE, mechanical design, CA
 
 - Formula SAE — Steering Designer
 - Gearbox Design
-- Autonomous Robot Project
-- Strain Measurement Project
-- Wind Turbine Project
+- Autonomous Robot 
+- Strain Measurement 
+- Miniature Wind Turbine 
 
 ## Currently Learning
 
