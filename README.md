@@ -24,4 +24,6 @@ Mechanical Engineering student at SJSU interested in FSAE, mechanical design, CA
 - Arduino
 - ESP32
 - Excel
+- MoTeC i2Pro
+- Wingeo
 
