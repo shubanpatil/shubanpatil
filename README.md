@@ -20,7 +20,6 @@ Mechanical Engineering student at SJSU interested in FSAE, mechanical design, CA
 ## Tools
 
 - SolidWorks
-- Fusion 360
 - Python
 - Arduino
 - ESP32
