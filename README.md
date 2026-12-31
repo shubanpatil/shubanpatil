@@ -21,7 +21,6 @@ Mechanical Engineering student at San José State University interested in FSAE,
 - SolidWorks
 - Fusion 360
 - Python
-- C++
 - Arduino
 - ESP32
 - Excel
