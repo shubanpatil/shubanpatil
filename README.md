@@ -4,7 +4,7 @@ Mechanical Engineering student at SJSU interested in FSAE, mechanical design, CA
 
 ## Projects
 
-- Formula SAE — Steering Team Member
+- Formula SAE — Steering Designer
 - Gearbox Design
 - Autonomous Robot Project
 - Strain Measurement Project
